@@ -4257,8 +4257,8 @@ void WIFI_SocketAccept_nbio (void) {
     /* Receive SockServer id string, polling mode */
     tout  = SYSTICK_MS(WIFI_SOCKET_TIMEOUT);
     ticks = GET_SYSTICK();
+    io.sock = io.rc;
     do {
-      io.sock = io.rc;
       TH_EXECUTE (F_RECV, WIFI_SOCKET_TIMEOUT);
       if (io.rc > 0) break;
     } while (GET_SYSTICK() - ticks < tout);
@@ -4304,8 +4304,8 @@ void WIFI_SocketAccept_nbio (void) {
     /* Receive SockServer id string, polling mode */
     tout  = SYSTICK_MS(WIFI_SOCKET_TIMEOUT_LONG);
     ticks = GET_SYSTICK();
+    io.sock = io.rc;
     do {
-      io.sock = io.rc;
       TH_EXECUTE (F_RECV, WIFI_SOCKET_TIMEOUT);
       if (io.rc > 0) break;
     } while (GET_SYSTICK() - ticks < tout);

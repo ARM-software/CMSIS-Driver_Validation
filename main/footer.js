@@ -1,7 +1,7 @@
 function writeHeader() {
-    document.write('Version 3.1.1-dev10');
+    document.write('Version 3.1.1-dev11');
 };
 
 function writeFooter()  {
-    document.write('Generated on Fri Aug 21 2026 12:11:08 for CMSIS-Driver Validation 3.1.1-dev10+g81a7e18. Copyright &copy; 2026 Arm Limited (or its affiliates). All rights reserved.');
+    document.write('Generated on Wed Dec 16 2026 08:10:09 for CMSIS-Driver Validation 3.1.1-dev11+g8a60a86. Copyright &copy; 2026 Arm Limited (or its affiliates). All rights reserved.');
 };

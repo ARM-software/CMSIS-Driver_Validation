@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2015-2025 Arm Limited. All rights reserved.
+ * Copyright (c) 2015-2026 Arm Limited. All rights reserved.
  *
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -34,8 +34,8 @@
 
 #include "cmsis_os2.h"
 
-#define GET_SYSTICK()   	osKernelGetTickCount()
-#define SYSTICK_MS(ms)  	(((uint32_t)(ms) * osKernelGetTickFreq()) / 1000U)
+#define GET_SYSTICK()       osKernelGetTickCount()
+#define SYSTICK_MS(ms)      (((uint32_t)(ms) * osKernelGetTickFreq()) / 1000U)
 
 #define GET_SYSTIMER()      osKernelGetSysTimerCount()
 #define SYSTIMER_US(us)     (((uint64_t)(us) *  osKernelGetSysTimerFreq()) / 1000000)

@@ -10,7 +10,9 @@
   <releases>
     <release version="3.1.1-dev">
       Active Development ...
+      - Fix framework timing macros
       - Fix USART Server application buffer initialization
+      - Fix WiFi Driver tests for SocketAccept in non-blocking mode
     </release>
   </releases>
 
@@ -130,7 +132,7 @@
   </conditions>
 
   <components>
-    <component Cclass="CMSIS Driver Validation" Cgroup="Framework" Cversion="2.0.0" condition="CMSIS Core with RTOS and STDOUT">
+    <component Cclass="CMSIS Driver Validation" Cgroup="Framework" Cversion="2.0.1" condition="CMSIS Core with RTOS and STDOUT">
       <description>Test framework</description>
       <RTE_Components_h>
         #define RTE_CMSIS_DV_PACK_VER   "3.1.0"
@@ -252,7 +254,7 @@
       </files>
     </component>
 
-    <component Cclass="CMSIS Driver Validation" Cgroup="WiFi" Cversion="1.6.1" condition="CMSIS Driver Validation WiFi">
+    <component Cclass="CMSIS Driver Validation" Cgroup="WiFi" Cversion="1.6.2" condition="CMSIS Driver Validation WiFi">
       <description>WiFi driver validation</description>
       <RTE_Components_h>
         #define RTE_CMSIS_DV_WIFI       /* Driver Validation WiFi enabled */
